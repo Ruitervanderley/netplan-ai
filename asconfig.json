@@ -1,0 +1,20 @@
+{
+    "targets": {
+        "release": {
+            "outFile": "public/cable-routing.wasm",
+            "optimizeLevel": 3,
+            "shrinkLevel": 1,
+            "sourceMap": false
+        },
+        "debug": {
+            "outFile": "public/cable-routing.debug.wasm",
+            "optimizeLevel": 0,
+            "shrinkLevel": 0,
+            "sourceMap": true,
+            "debug": true
+        }
+    },
+    "options": {
+        "bindings": "esm"
+    }
+}

@@ -1,0 +1,76 @@
+components/ExportPreview.tsx(182,34): error TS18048: 'preview.renderW' is possibly 'undefined'.
+components/ExportPreview.tsx(183,35): error TS18048: 'preview.renderH' is possibly 'undefined'.
+components/PassageEditor.tsx(21,43): error TS2353: Object literal may only specify known properties, and 'allowPerforation' does not exist in type '{ length?: string | undefined; label?: string | undefined; notes?: string | undefined; }'.
+components/PassageEditor.tsx(28,43): error TS2353: Object literal may only specify known properties, and 'perforationCost' does not exist in type '{ length?: string | undefined; label?: string | undefined; notes?: string | undefined; }'.
+components/PropertiesPanel.tsx(594,13): error TS2322: Type '{ warnings: ValidationWarning[]; onSelectWarning: (ids: any) => void; }' is not assignable to type 'IntrinsicAttributes & ValidationPanelProps'.
+  Property 'warnings' does not exist on type 'IntrinsicAttributes & ValidationPanelProps'.
+components/PropertiesPanel.tsx(595,31): error TS7006: Parameter 'ids' implicitly has an 'any' type.
+components/PropertiesPanel.tsx(901,28): error TS2339: Property 'type' does not exist on type 'never'.
+components/PropertiesPanel.tsx(902,28): error TS2339: Property 'type' does not exist on type 'never'.
+components/PropertiesPanel.tsx(903,28): error TS2339: Property 'type' does not exist on type 'never'.
+components/PropertiesPanel.tsx(907,106): error TS2339: Property 'type' does not exist on type 'never'.
+components/PropertiesPanel.tsx(913,43): error TS2339: Property 'type' does not exist on type 'never'.
+components/PropertiesPanel.tsx(914,70): error TS2339: Property 'id' does not exist on type 'never'.
+components/PropertiesPanel.tsx(926,43): error TS2339: Property 'cableType' does not exist on type 'never'.
+components/PropertiesPanel.tsx(927,70): error TS2339: Property 'id' does not exist on type 'never'.
+components/PropertiesPanel.tsx(940,45): error TS2339: Property 'infrastructureType' does not exist on type 'never'.
+components/PropertiesPanel.tsx(941,72): error TS2339: Property 'id' does not exist on type 'never'.
+components/PropertiesPanel.tsx(955,43): error TS2339: Property 'metadata' does not exist on type 'never'.
+components/PropertiesPanel.tsx(956,70): error TS2339: Property 'id' does not exist on type 'never'.
+components/PropertiesPanel.tsx(956,110): error TS2339: Property 'metadata' does not exist on type 'never'.
+components/PropertiesPanel.tsx(978,35): error TS2339: Property 'metadata' does not exist on type 'never'.
+components/PropertiesPanel.tsx(987,35): error TS2339: Property 'metadata' does not exist on type 'never'.
+components/PropertiesPanel.tsx(988,56): error TS2339: Property 'id' does not exist on type 'never'.
+components/PropertiesPanel.tsx(988,90): error TS2339: Property 'metadata' does not exist on type 'never'.
+components/PropertiesPanel.tsx(1059,22): error TS2304: Cannot find name 'CheckCircle2'.
+hooks/useProjectState.ts(15,13): error TS2739: Type '{ nodes: any; connections: any; walls: any; structures: any; notes: any; rooms: any; backgroundImage: any; layerVisibility: any; grid: any; selectedIds: any; mode: "SELECT"; addingType: null; addingStructureType: null; assigningInfraType: null; }' is missing the following properties from type 'ProjectState': infrastructure, addingInfraType
+hooks/useProjectState.ts(54,9): error TS2322: Type 'null' is not assignable to type '{ url: string | null; scale: number; opacity: number; x: number; y: number; width?: number | undefined; height?: number | undefined; }'.
+hooks/useProjectState.ts(130,17): error TS2322: Type 'null' is not assignable to type '{ url: string | null; scale: number; opacity: number; x: number; y: number; width?: number | undefined; height?: number | undefined; }'.
+tests/app.integration.test.tsx(10,12): error TS2708: Cannot use namespace 'jest' as a value.
+tests/app.integration.test.tsx(10,42): error TS7006: Parameter 'query' implicitly has an 'any' type.
+tests/app.integration.test.tsx(14,20): error TS2708: Cannot use namespace 'jest' as a value.
+tests/app.integration.test.tsx(15,23): error TS2708: Cannot use namespace 'jest' as a value.
+tests/app.integration.test.tsx(16,25): error TS2708: Cannot use namespace 'jest' as a value.
+tests/app.integration.test.tsx(17,28): error TS2708: Cannot use namespace 'jest' as a value.
+tests/app.integration.test.tsx(18,22): error TS2708: Cannot use namespace 'jest' as a value.
+utils/bomGenerator.ts(86,42): error TS2339: Property 'find' does not exist on type 'Record<DeviceType, DeviceDefinition>'.
+utils/bomGenerator.ts(86,47): error TS7006: Parameter 'd' implicitly has an 'any' type.
+utils/bomGenerator.ts(213,30): error TS2339: Property 'name' does not exist on type 'ProjectState'.
+utils/bulkEditValidation.ts(33,9): error TS2322: Type '(node: Node, changes: Partial<Node>) => { cameraConfig: { poeEnabled: false; poePower: number; cameraType?: "ip" | "analog" | undefined; model?: string | undefined; ... 5 more ...; fps?: 15 | ... 3 more ... | undefined; }; }' is not assignable to type '(node: Node, changes: Partial<Node>) => Partial<Node>'.
+  Call signature return types '{ cameraConfig: { poeEnabled: false; poePower: number; cameraType?: "ip" | "analog" | undefined; model?: string | undefined; resolution?: "2MP" | "4MP" | "5MP" | "8MP" | "12MP" | undefined; ... 4 more ...; fps?: 15 | ... 3 more ... | undefined; }; }' and 'Partial<Node>' are incompatible.
+    The types of 'cameraConfig.cameraType' are incompatible between these types.
+      Type '"ip" | "analog" | undefined' is not assignable to type '"ip" | "analog"'.
+        Type 'undefined' is not assignable to type '"ip" | "analog"'.
+utils/bulkEditValidation.ts(115,9): error TS2322: Type '(node: Node, changes: Partial<Node>) => { cameraConfig: { bitrate: number; cameraType?: "ip" | "analog" | undefined; model?: string | undefined; resolution?: "2MP" | ... 4 more ... | undefined; ... 5 more ...; fps?: 15 | ... 3 more ... | undefined; }; }' is not assignable to type '(node: Node, changes: Partial<Node>) => Partial<Node>'.
+  Call signature return types '{ cameraConfig: { bitrate: number; cameraType?: "ip" | "analog" | undefined; model?: string | undefined; resolution?: "2MP" | "4MP" | "5MP" | "8MP" | "12MP" | undefined; lens?: "2.8mm" | ... 4 more ... | undefined; ... 4 more ...; fps?: 15 | ... 3 more ... | undefined; }; }' and 'Partial<Node>' are incompatible.
+    The types of 'cameraConfig.cameraType' are incompatible between these types.
+      Type '"ip" | "analog" | undefined' is not assignable to type '"ip" | "analog"'.
+        Type 'undefined' is not assignable to type '"ip" | "analog"'.
+utils/dataValidation.test.ts(140,9): error TS2322: Type '"ethernet"' is not assignable to type '"fiber" | "coax" | "utp" | undefined'.
+utils/dataValidation.test.ts(161,53): error TS2345: Argument of type 'Partial<Node>' is not assignable to parameter of type 'Node'.
+  Types of property 'id' are incompatible.
+    Type 'string | undefined' is not assignable to type 'string'.
+      Type 'undefined' is not assignable to type 'string'.
+utils/dataValidation.test.ts(171,9): error TS2322: Type '"ethernet"' is not assignable to type '"fiber" | "coax" | "utp" | undefined'.
+utils/dataValidation.test.ts(183,53): error TS2345: Argument of type 'Partial<Node>' is not assignable to parameter of type 'Node'.
+  Types of property 'id' are incompatible.
+    Type 'string | undefined' is not assignable to type 'string'.
+      Type 'undefined' is not assignable to type 'string'.
+utils/dataValidation.test.ts(192,9): error TS2322: Type '"ethernet"' is not assignable to type '"fiber" | "coax" | "utp" | undefined'.
+utils/dataValidation.test.ts(241,13): error TS2322: Type '"ethernet"' is not assignable to type '"fiber" | "coax" | "utp" | undefined'.
+utils/dataValidation.test.ts(271,13): error TS2322: Type '"ethernet"' is not assignable to type '"fiber" | "coax" | "utp" | undefined'.
+utils/dataValidation.ts(376,5): error TS2322: Type '{ url: string | null; scale: number; opacity: number; x: number; y: number; width?: number | undefined; height?: number | undefined; } | null' is not assignable to type '{ url: string | null; scale: number; opacity: number; x: number; y: number; width?: number | undefined; height?: number | undefined; }'.
+  Type 'null' is not assignable to type '{ url: string | null; scale: number; opacity: number; x: number; y: number; width?: number | undefined; height?: number | undefined; }'.
+utils/pathfinding.test.ts(10,7): error TS2739: Type '{ id: string; x1: number; y1: number; x2: number; y2: number; thickness: number; }' is missing the following properties from type 'Wall': passages, allowPerforation, perforationCost
+utils/roomDetection.test.ts(9,44): error TS2345: Argument of type 'never[]' is not assignable to parameter of type 'number'.
+utils/roomDetection.test.ts(15,44): error TS2345: Argument of type 'never[]' is not assignable to parameter of type 'number'.
+utils/roomDetection.test.ts(21,9): error TS2739: Type '{ id: string; x1: number; y1: number; x2: number; y2: number; thickness: number; }' is missing the following properties from type 'Wall': passages, allowPerforation, perforationCost
+utils/roomDetection.test.ts(22,9): error TS2739: Type '{ id: string; x1: number; y1: number; x2: number; y2: number; thickness: number; }' is missing the following properties from type 'Wall': passages, allowPerforation, perforationCost
+utils/roomDetection.test.ts(23,9): error TS2739: Type '{ id: string; x1: number; y1: number; x2: number; y2: number; thickness: number; }' is missing the following properties from type 'Wall': passages, allowPerforation, perforationCost
+utils/roomDetection.test.ts(24,9): error TS2739: Type '{ id: string; x1: number; y1: number; x2: number; y2: number; thickness: number; }' is missing the following properties from type 'Wall': passages, allowPerforation, perforationCost
+utils/roomDetection.test.ts(27,44): error TS2345: Argument of type 'never[]' is not assignable to parameter of type 'number'.
+utils/roomDetection.test.ts(40,9): error TS2739: Type '{ id: string; x1: number; y1: number; x2: number; y2: number; thickness: number; }' is missing the following properties from type 'Wall': passages, allowPerforation, perforationCost
+utils/roomDetection.test.ts(41,9): error TS2739: Type '{ id: string; x1: number; y1: number; x2: number; y2: number; thickness: number; }' is missing the following properties from type 'Wall': passages, allowPerforation, perforationCost
+utils/roomDetection.test.ts(42,9): error TS2739: Type '{ id: string; x1: number; y1: number; x2: number; y2: number; thickness: number; }' is missing the following properties from type 'Wall': passages, allowPerforation, perforationCost
+utils/roomDetection.test.ts(43,9): error TS2739: Type '{ id: string; x1: number; y1: number; x2: number; y2: number; thickness: number; }' is missing the following properties from type 'Wall': passages, allowPerforation, perforationCost
+utils/roomDetection.test.ts(46,44): error TS2345: Argument of type 'never[]' is not assignable to parameter of type 'number'.

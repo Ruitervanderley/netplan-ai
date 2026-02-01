@@ -1,0 +1,5 @@
+{
+  "name": "NetPlan AI",
+  "description": "A professional tool for designing network and CCTV security systems. Plan your topology, visualize connections, and get AI-powered technical advice using Gemini.",
+  "requestFramePermissions": []
+}
